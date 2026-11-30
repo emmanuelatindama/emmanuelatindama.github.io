@@ -114,7 +114,12 @@ ninja.data = [{
           section: "News",},{id: "news-latest-blog-post-equivalence-concordance-rate-ecr-calibrating-equivalence-acceptance-criteria-aug-25-2026",
           title: 'Latest blog post: Equivalence Concordance Rate (ECR): Calibrating Equivalence Acceptance Criteria (Aug 25,...',
           description: "",
-          section: "News",},{id: "projects-exploring-mechanics",
+          section: "News",},{id: "projects-exploring-economics",
+          title: 'Exploring Economics',
+          description: "Interactive explainers on what money is, how banks create it, and what happens if money is issued in step with production.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/exploring_economics/";
+            },},{id: "projects-exploring-mechanics",
           title: 'Exploring Mechanics',
           description: "An interactive, mathematics-first path through classical mechanics, from Newton&#39;s laws to gyroscopes and chaos.",
           section: "Projects",handler: () => {
