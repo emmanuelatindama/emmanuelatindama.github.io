@@ -69,7 +69,8 @@ work, a spinning wheel that turns sideways instead of falling, a curve that
 gets a bead downhill faster than the straight line between two points.
 
 Each section below is one stretch of that path, building from vectors and
-Newton's laws up through energy, momentum, machines, rotation, oscillation, and
+Newton's laws up through energy, momentum, machines, rotation, oscillation,
+waves, fluids, and
 a set of problems built specifically to break the intuition the earlier
 sections just built. Every page starts with a prediction before it shows you
 the answer.
@@ -168,23 +169,45 @@ the answer.
   </div>
 
   <div class="em-card">
-    <h3>9. Counterintuitive mechanics problems</h3>
+    <h3>9. Mechanical waves</h3>
+    <p>
+      Shake one end of a rope and the bump travels, but no piece of the rope
+      goes anywhere. Wave speed, interference, reflections that flip upside
+      down, guitar-string harmonics, organ pipes you can hear, and the
+      Doppler shift right up to a sonic boom.
+    </p>
+    <a class="em-go" href="{{ '/exploring-mechanics/09-waves/' | relative_url }}">Check out mechanical waves →</a>
+  </div>
+
+  <div class="em-card">
+    <h3>10. Fluids: pressure, buoyancy, and flow</h3>
+    <p>
+      Why a stiletto presses harder than an elephant, why a narrow glass and a
+      wide lake press equally hard at the same depth, how a hydraulic press
+      lifts a car, why no straw works past 10 m, and why the water leaving a
+      tank shoots farthest from the middle hole.
+    </p>
+    <a class="em-go" href="{{ '/exploring-mechanics/10-fluids/' | relative_url }}">Check out fluids →</a>
+  </div>
+
+  <div class="em-card">
+    <h3>11. Counterintuitive mechanics problems</h3>
     <p>
       A double cone that appears to roll uphill, a chain that fountains above
       the container it falls from, a straight line that loses a race to a
       curve. Predict the outcome before you read the resolution.
     </p>
-    <a class="em-go" href="{{ '/exploring-mechanics/09-unintuitive-problems/' | relative_url }}">Check out the unintuitive problems →</a>
+    <a class="em-go" href="{{ '/exploring-mechanics/11-unintuitive-problems/' | relative_url }}">Check out the unintuitive problems →</a>
   </div>
 
   <div class="em-card">
-    <h3>10. Real-world capstones</h3>
+    <h3>12. Real-world capstones</h3>
     <p>
       Bowling, bicycles, roller coasters, bridges, bows, and catapults, each
       built up in stages from the sections above — the payoff for having
       learned the individual pieces first.
     </p>
-    <a class="em-go" href="{{ '/exploring-mechanics/10-capstones/' | relative_url }}">Check out the capstones →</a>
+    <a class="em-go" href="{{ '/exploring-mechanics/12-capstones/' | relative_url }}">Check out the capstones →</a>
   </div>
 
 </div>
